@@ -3,7 +3,6 @@
 <p align="center">
   <img src="assets/hero.png" alt="Lynote AI Text Detector" width="100%" />
 </p>
-<p align="center"><a href="https://www.producthunt.com/products/lynote-ai-study-agent?launch=lynote-ai-study-agent" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=123456&theme=light" alt="Featured on Product Hunt" width="250" height="55"/></a></p>
 
 
 <p align="center">

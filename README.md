@@ -36,6 +36,10 @@ Rather than treating every document as entirely human-written or entirely AI-gen
 
 The repository also includes a separate lightweight local analyzer for explainable, offline text-risk triage. The local analyzer and the production two-level model are different components; their capabilities and evaluation results should not be conflated.
 
+## More from Lynote
+
+We also built [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent), an open-source AI Tutor skill with a permission table that defines what it can do and when it needs to ask. The repo includes a benchmark of 19 models across 3,435 conversations. See what each model does when a student asks it to move an exam, clear their study history, or just give them the answer.
+
 ## Features
 
 ### Document-Level AI Text Detection
